@@ -72,6 +72,13 @@ header h2 {
 
 /* Barre de navigation */
 
+nav {
+    position: sticky;
+    top: 172px;
+    z-index: 999;
+    background-color: #e0f7f0;
+}
+
 nav ul {
     display: flex;
     flex-wrap: wrap;
@@ -107,12 +114,12 @@ nav ul :last-child a {
 
 .anchor {
     position: absolute;
-    top: -200px;
+    top: -270px;
 }
 
 /* Frise */
 
-#frise img {
+#frisevisuel img {
     margin: 0;
     width: 100%;
     max-width: 1500px;
@@ -141,6 +148,7 @@ main>section {
     color: #036e89;
     font-weight: bold;
 }
+
 /* Compétences */
 
 #detailcompetences {
