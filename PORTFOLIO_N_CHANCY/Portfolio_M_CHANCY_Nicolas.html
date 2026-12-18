@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio CHANCY N</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <script src="portfoliojs.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>NICOLAS CHANCY</h1>
+        <h2>Concepteur développeur d’applications</h2>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projet">Projets</a></li>
+            <li><a href="#presentation">Présentation</a></li>
+            <li><a href="#apropos">A propos de moi</a></li>
+        </ul>
+    </nav>
+    <aside class="contactcontainer">
+        <button id="voletder" class="contactboutton">
+            Contact
+        </button>
+        <div class="formulairecontact" id="FormulaireContact">
+            <h2>Vous souhaitez être contacté ?</h2>
+            <form action="https://formsubmit.co/0f83aed1f835e978a4a5b00f344a97f9" method="POST">
+                <div class="ligneformulaire">
+                    <label for="nom"> Nom :</label>
+                    <input type="text" name="nom" id="nom" placeholder="DUPONT" required>
+                </div>
+                <div class="ligneformulaire">
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" name="prenom" id="prenom" placeholder="Jacques" required>
+                </div>
+                <div class="ligneformulaire">
+                    <label for="mail">Mail :</label>
+                    <input type="email" name="mail" id="mail" placeholder="jacquesdupont@mail.fr" required>
+                </div>
+                <div class="ligneformulaire">
+                    <label for="message">Votre message :</label>
+                    <textarea id="message" name="message" rows="5" cols="40" placeholder="Écrivez votre texte ici..."
+                        required></textarea>
+                </div>
+                <input type="hidden" name="_subject" value="Message depuis mon portfolio">
+                <input type="hidden" name="_captcha" value="true">
+                <input type="submit" value="Envoyer">
+            </form>
+            <h2>Vous souhaitez me contacter ?</h2>
+            <div class="reseauxcontact">
+                <div class="contactelement">
+                    <img src="Images/linkedin.png" alt="linkedin">
+                    <a href="www.linkedin.com/in/nicolas-chancy-1218b5454"> linkedin</a>
+                </div>
+
+                <div class="contactelement">
+                    <img src="Images/email.png" alt="Email">
+                    <a href="mailto:chancy.nicolas@gmail.com?subject=Prise%20de%20contact%20M.%20CHANCY">Mail</a>
+                </div>
+            </div>
+            <div class="rgpd">
+                <p>
+                    Les informations transmises sont utilisées uniquement
+                    pour répondre à votre demande.
+                    <a href="confidentialite.html" target="_blank">En savoir plus</a>.
+                </p>
+            </div>
+        </div>
+        <div class="cvcontainer">
+            <a href="Pdf/cvncicolaschancy.pdf" target="_blank" class="cvboutton">
+                CV
+            </a>
+        </div>
+    </aside>
+    <main>
+        <a href="" class="anchor" id="apropos"></a>
+        <section id="aproposdetail">
+            <h2>A propos de moi</h2>
+            <p>Etudiant en BUT Informatique à l'IUT 2 de GRENOBLE et ancien Infirmier, passionné par les nouvelles
+                technologies et le développement informatique, je suis constamment à la recherche de nouvelles
+                connaissances et de
+                compétences à acquérir. <br>
+                Je m'intéresse particulièrement à la transformation numérique du secteur de la santé et aux solutions
+                informatiques permettant
+                d'améliorer la qualité des soins, la gestion des données et le quotidien des professionnels de santé.
+            </p>
+        </section>
+        <section id="frise">
+            <h2>Parcours</h2>
+            <figure>
+                <img src="Images/Frise.png" alt="frise">
+                <figcaption></figcaption>
+            </figure>
+        </section>
+        <section id="detailcompetences">
+            <a href="" class="anchor" id="competences"></a>
+            <h2>Compétences</h2>
+            <section id="technique">
+                <div id="frontend">
+                    <h3>Compétences techniques</h3>
+                    <h4>Front-end</h4>
+                    <div class="technologies">
+                        <figure>
+                            <img src="Images/html5.png" alt="HTML5">
+                            <figcaption>HTML5</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="Images/css3.png" alt="CSS3">
+                            <figcaption>CSS3 </figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <div id="backend">
+                    <h4>Back-end</h4>
+                    <div class="technologies">
+                        <figure>
+                            <img src="Images/java.png" alt="Java">
+                            <figcaption>Java</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="Images/python.png" alt="Python">
+                            <figcaption>Python</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="Images/c.png" alt="C">
+                            <figcaption>C</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="Images/sql.png" alt="SQL">
+                            <figcaption>SQL </figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <div id="logiciels">
+                    <h4>Dossier Patient Informatisé</h4>
+                    <div class="technologies">
+                        <figure>
+                            <img src="Images/cristalink.png" alt="cristallink">
+                            <figcaption>Cristal Link</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="Images/easily.png" alt="easily">
+                            <figcaption>EASILY </figcaption>
+                        </figure>
+                        <figure>
+                            <img src="Images/asclepios.png" alt="asclepios">
+                            <figcaption>ASCLEPIOS </figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+            </section>
+            <section id="operationnelle">
+                <h3>Compétences opérationnelles</h3>
+                <ul>
+                    <li>Documentation / Procédures</li>
+                    <li>Tests de non régression</li>
+                    <li>Pilotage transverse</li>
+                    <li>Travail sur données sensibles/critiques/RGPD</li>
+                    <li>Formation des Utilisateurs</li>
+                    <li>Gestion de pannes</li>
+                </ul>
+                <figure>
+                    <img src="Images/competencesop.png" alt="competencesop">
+                </figure>
+            </section>
+            <section id="softskills">
+                <h3>Compétences transversales</h3>
+                <ul>
+                    <li>Esprit d'Equipe</li>
+                    <li>Adaptabilité</li>
+                    <li>Rigueur</li>
+                    <li>Ecoute/Empathie</li>
+                    <li>Force de proposition</li>
+                    <li>Esprit critique</li>
+                </ul>
+                <figure>
+                    <img src="Images/competencestr.png" alt="competencestr">
+                </figure>
+            </section>
+        </section>
+        <section id="mesprojet">
+            <a href="" class="anchor" id="projet"></a>
+            <h2>Projets</h2>
+            <div class="flip-card-container">
+                <section class="flip-card" id="requete">
+                    <div class="flip-card-inner">
+                        <!-- Face avant -->
+                        <div class="flip-card-front">
+                            <h2>Développement de requête</h2>
+                        </div>
+                        <!-- Face arrière -->
+                        <div class="flip-card-back">
+                            <h2> Requêtes SQL </h2>
+                            <p>Critères qualités HAS</p>
+                            <p>Traçabilité des stupéfiants</p>
+                            <p>Recherches de diagnostics</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="flip-card" id="formulaire">
+                    <div class="flip-card-inner">
+                        <!-- Face avant -->
+                        <div class="flip-card-front">
+                            <h2>Création de formulaire Dossier Patients Informatisé </h2>
+                        </div>
+                        <!-- Face arrière -->
+                        <div class="flip-card-back">
+                            <h2>Formulaire en C# FormStudio</h2>
+                            <p>Insuffisance rénale chronique</p>
+                            <p>Consultation anesthésie</p>
+                            <p>Osthéoporose</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="flip-card" id="migration">
+                    <div class="flip-card-inner">
+                        <!-- Face avant -->
+                        <div class="flip-card-front">
+                            <h2>Migration de Dossier Patients Informatisé</h2>
+                        </div>
+                        <!-- Face arrière -->
+                        <div class="flip-card-back">
+                            <h2>Cristal Link vers EASILY</h2>
+                            <img src="Images/cristalink.png" alt="cristalink">
+                            <img src="Images/easily.png" alt="easily">
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+        <section id="presentationdetail">
+            <a href="" class="anchor" id="presentation"></a>
+            <h2>Présentation</h2>
+            <div id="entete">
+                <div id="description">
+                    <p>Ancien Infirmier et actuellement en formation à l'IUT de Grenoble 2 afin d'acquérir un Brevet
+                        Universitaire Technologique
+                        "Réalisation d'applications : conception, développement, validation". <br>
+                        Au cours de mon exercice en tant qu'Infirmier et Responsable Projet Utilisateurs, j'ai pu
+                        observer la partie grandissante
+                        de l'Informatique au sens large dans le domaine de la santé.
+                        J'ai travaillé avec plusieurs Dossiers Patients Informatisés (DPI) ainsi que des logiciels
+                        spéciques aux Hôpitaux. <br>
+                        Curieux, motivé et rigoureux, j'aime relever des défis, résoudre des problèmes et mettre en
+                        pratique mes connaissances à travers
+                        différents projets. <br>
+                        Le travail d'Equipe, l'adaptabilité et l'écoute et l'échange sont des comptétences auxquelles
+                        j'accorde beaucoup d'importances.
+                        N'hésitez pas à transmettre vos coordonnées ou me contacter si mon profil vous interresse.
+                    </p>
+                </div>
+                <div id="photocv">
+                    <img src="Images/photocv.png" alt="Photo M CHANCY Niclas">
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
